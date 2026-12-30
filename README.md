@@ -75,6 +75,7 @@
 
 <p align="center">
 <a href="https://amrk.pages.dev/#work"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/toolkit-light.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.webp">
   <img src="assets/toolkit-dark.webp" width="80%" alt="Explore selected work — Mobile (Flutter, Dart, Swift), Web (React, TypeScript) and Backend (C#, .NET, SQL Server)">
@@ -102,7 +103,10 @@
 <a id="port"></a>
 <hr>
 <p align="center">
-  <img width="32" src="assets/monogram.svg" alt="AK"><br>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/monogram-light.svg">
+    <img width="32" src="assets/monogram.svg" alt="AK">
+  </picture><br>
   <b>Alexandria, Egypt</b><br>
   Open to software engineering internships and junior roles.<br>
   <sub>REMOTE &nbsp; / &nbsp; ON SITE IN ALEXANDRIA</sub><br><br>
