@@ -16,8 +16,8 @@
 </p>
 
 <h3>Hi, I'm Amr.</h3>
-<p>I build mobile apps with Flutter and Swift, web interfaces with React, and APIs with .NET.</p>
-<p>My favorite part is following a single tap through the whole system. When you tap <b>Save</b>, what changes on screen? What gets written to the database? What happens if you lose signal halfway through?</p>
+<p>I'm a mobile and full-stack engineer based in Alexandria, Egypt. I build apps with Flutter, Swift and React Native, web interfaces with React and TypeScript, and APIs with .NET.</p>
+<p>I like figuring out what happens after you tap <b>Save</b>. In <a href="https://github.com/Amr3006/Voyage">Voyage</a>, that means keeping an itinerary edit safe even if you close the app offline. In <a href="https://github.com/Amr3006/mindscrap">MindScrap</a>, it means finding a saved paper months later from a phrase you remember.</p>
 <p><a href="https://amrk.pages.dev/"><b>Explore my portfolio ↗</b></a></p>
 
 <a id="work"></a>
@@ -27,7 +27,7 @@
 
 <h3><a href="https://github.com/Amr3006/mindscrap">MindScrap ↗</a> &nbsp; <sub>PERSONAL KNOWLEDGE LIBRARY</sub></h3>
 
-<p>I can remember a sentence from a paper long after I've forgotten its filename. I built MindScrap so that sentence is enough to find it again.</p>
+<p>MindScrap brings links, notes, code, images and PDFs into one searchable library. It tags each item and sorts it by topic as you save it.</p>
 
 <code>React</code> <code>TypeScript</code> <code>Cloudflare Workers</code> <code>D1</code> <code>R2</code> <code>Gemini</code>
 
