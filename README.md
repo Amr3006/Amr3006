@@ -53,10 +53,11 @@
 <code>Flutter</code> <code>Cubit</code> <code>Dio</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Amr3006/Social_App"><img width="100%" src="assets/social0.webp" alt="Profile and photo feed in my Flutter social app"></a>
-<h3><a href="https://github.com/Amr3006/Social_App">Social App ↗</a></h3>
-<p>A shared feed with photos, comments and live conversations. I designed the Firestore data model and built the upload and sign-in flows.</p>
-<code>Flutter</code> <code>Bloc</code> <code>Firebase</code>
+<a href="https://github.com/Amr3006/Voyage"><img width="100%" src="assets/voyage.jpg" alt="Voyage group trip planner on desktop and mobile"></a>
+<h3><a href="https://github.com/Amr3006/Voyage">Voyage ↗</a></h3>
+<p>Plan a trip together, edit the itinerary offline and split expenses across currencies. I built the mobile app to save each edit locally and sync it once when the connection returns.</p>
+<code>React Native</code> <code>SQLite</code> <code>PostgreSQL</code>
+<p><a href="https://github.com/Amr3006/Voyage/blob/main/docs/portfolio/walkthrough.webm">Watch the 66-second demo ↗</a></p>
 </td>
 </tr>
 </table>
