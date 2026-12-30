@@ -1,7 +1,12 @@
-<a href="https://amrk.pages.dev/"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/alexandria-day.svg">
-  <img width="100%" src="assets/alexandria.svg" alt="Amr Kamaleldin — Mobile and full-stack engineer in Alexandria, Egypt">
-</picture></a>
+<p align="center">
+  <a href="https://amrk.pages.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/alexandria.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/alexandria-day.svg">
+      <img src="assets/alexandria-day.svg" width="100%" alt="Amr Kamaleldin — Mobile and full-stack engineer in Alexandria, Egypt">
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   <a href="#work">Selected work</a> &nbsp; ◇ &nbsp;
