@@ -57,9 +57,15 @@ mobile/    web/    backend/
 <p><a href="https://github.com/Amr3006/Voyage/blob/main/docs/portfolio/Case_Study.md">Read the case study ↗</a></p>
 
 <p align="center">
-<a href="https://github.com/Amr3006/mindscrap"><img width="49%" src="assets/mindscrap-hero.jpg" alt="Mindscrap preview"></a><img width="2%" src="assets/gap.png" alt=""><a href="https://github.com/Amr3006/Mal_App"><img width="49%" src="assets/mal-hero.png" alt="MAL Lite preview"></a><br>
-<a href="https://github.com/Amr3006/mindscrap"><img width="49%" src="assets/mindscrap-caption.svg" alt="Mindscrap — React · TypeScript · Gemini. Save links, notes, code, images and PDFs. Gemini summarizes each item in your language and files it by topic."></a><img width="2%" src="assets/gap.png" alt=""><a href="https://github.com/Amr3006/Mal_App"><img width="49%" src="assets/mal_app-caption.svg" alt="MAL Lite — Flutter · Cubit · Dio. Browse seasonal anime, keep a watchlist and share reactions. I built the API client, app state and community feed."></a>
+  <a href="https://github.com/Amr3006/mindscrap"><img width="49%" src="assets/mindscrap-hero.jpg" alt="Mindscrap on iPhone in light and dark modes"></a>
+  <a href="https://github.com/Amr3006/Mal_App"><img width="49%" src="assets/mal-hero.png" alt="MyAnimeList Companion showing anime rankings and a series detail screen"></a>
 </p>
+
+<p><a href="https://github.com/Amr3006/mindscrap"><b>Mindscrap ↗</b></a> · <code>React</code> <code>TypeScript</code> <code>Gemini</code><br>
+Save links, notes, code, images and PDFs from your browser or the iOS share sheet. Gemini summarizes each item in your language and files it by topic.</p>
+
+<p><a href="https://github.com/Amr3006/Mal_App"><b>MAL Lite ↗</b></a> · <code>Flutter</code> <code>Cubit</code> <code>Dio</code><br>
+Browse seasonal anime, keep a watchlist and post a reaction linked to the show. I built the API client, app state and community feed.</p>
 
 <!-- <details>
 <summary><b>How Mindscrap makes a PDF searchable</b></summary>
