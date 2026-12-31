@@ -101,22 +101,8 @@ Browse seasonal anime, keep a watchlist and post a reaction linked to the show. 
   <img src="assets/toolkit-dark.webp" width="80%" alt="Explore selected work — Mobile, Web and Backend">
 </picture></a>
 <br>
-<!-- Each technology is an independent PNG. Edit the URL and alt text together. -->
-<!-- Mobile -->
-<img width="5%" src="https://img.icons8.com/color/96/flutter.png" alt="Flutter" title="Flutter">
-<img width="5%" src="https://img.icons8.com/color/96/dart.png" alt="Dart" title="Dart">
-<img width="5%" src="https://img.icons8.com/color/96/swift.png" alt="Swift" title="Swift">
-<img src="assets/gap.png" width="10%" alt="">
-<!-- Web -->
-<img width="5%" src="https://img.icons8.com/color/96/react-native.png" alt="React" title="React">
-<img width="5%" src="https://img.icons8.com/color/96/typescript.png" alt="TypeScript" title="TypeScript">
-<img width="5%" src="https://img.icons8.com/color/96/nextjs.png" alt="Next.js" title="Next.js">
-<img src="assets/gap.png" width="10%" alt="">
-<!-- Backend -->
-<img width="5%" src="https://img.icons8.com/color/96/c-sharp-logo.png" alt="C#" title="C#">
-<img width="5%" src="https://img.icons8.com/color/96/net-framework.png" alt=".NET" title=".NET">
-<img width="5%" src="https://img.icons8.com/color/96/microsoft-sql-server.png" alt="SQL Server" title="SQL Server">
-<br><sub><a href="https://icons8.com/">Icons by Icons8</a></sub>
+<!-- Keep the images adjacent so whitespace does not shift the groups. -->
+<img src="assets/gap.png" width="2.5%" alt=""><!-- Mobile --><img width="5%" src="https://img.icons8.com/color/96/flutter.png" alt="Flutter" title="Flutter"><img width="5%" src="https://img.icons8.com/color/96/dart.png" alt="Dart" title="Dart"><img width="5%" src="https://img.icons8.com/color/96/swift.png" alt="Swift" title="Swift"><img src="assets/gap.png" width="11.6667%" alt=""><!-- Web --><img width="5%" src="https://img.icons8.com/color/96/react-native.png" alt="React" title="React"><img width="5%" src="https://img.icons8.com/color/96/typescript.png" alt="TypeScript" title="TypeScript"><img width="5%" src="https://img.icons8.com/color/96/nextjs.png" alt="Next.js" title="Next.js"><img src="assets/gap.png" width="9.1667%" alt=""><!-- Backend --><img width="5%" src="https://img.icons8.com/color/96/c-sharp-logo.png" alt="C#" title="C#"><img width="5%" src="https://img.icons8.com/color/96/net-framework.png" alt=".NET" title=".NET"><img width="5%" src="https://img.icons8.com/color/96/microsoft-sql-server.png" alt="SQL Server" title="SQL Server"><img width="5%" src="https://img.icons8.com/color/96/nextjs.png" alt="Next.js" title="Next.js">
 </p>
 
 <a id="lab"></a>
