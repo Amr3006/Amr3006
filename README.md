@@ -54,7 +54,7 @@ mobile/    web/    backend/
 
 <p><a href="https://github.com/Amr3006/Voyage/blob/main/docs/portfolio/Case_Study.md">Read the case study ↗</a></p>
 
-<table>
+<table border="0" style="border: none;">
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Amr3006/mindscrap"><img width="100%" src="assets/mindscrap-hero.jpg" alt="Mindscrap on iPhone in light and dark modes"></a>
