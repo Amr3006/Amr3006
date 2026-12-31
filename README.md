@@ -20,7 +20,7 @@
       /| \      amr@alexandria:~$ whoami
      /_|__\     Amr Kamaleldin
    \_______/    Software engineer
- ~~~  ~~~  ~~~  Alexandria, Egypt
+ ~~~  ~~~  ~~~  
 
 amr@alexandria:~$ cat about.txt
 > I build mobile apps and web platforms.
@@ -34,7 +34,7 @@ amr@alexandria:~$ ls ~/work
 mobile/    web/    backend/
 ```
 
-<p align="center"><a href="https://amrk.pages.dev/"><b>Explore my portfolio ↗</b></a></p>
+<!-- <p align="center"><a href="https://amrk.pages.dev/"><b>Explore my portfolio ↗</b></a></p> -->
 
 <a id="work"></a>
 <h2>
@@ -71,7 +71,7 @@ mobile/    web/    backend/
 </tr>
 </table>
 
-<details>
+<!-- <details>
 <summary><b>How Mindscrap makes a PDF searchable</b></summary>
 <ol>
 <li>PDF.js extracts the text and creates a first-page thumbnail on your device.</li>
@@ -87,7 +87,7 @@ mobile/    web/    backend/
 <li><a href="https://github.com/Amr3006/Online_Shop_App"><b>Salla Go</b></a> · A Flutter storefront with category browsing, product pages and saved favorites.</li>
 <li><a href="https://github.com/Amr3006/University_Events_App"><b>University Events</b></a> · An app for finding extracurricular events at E-JUST.</li>
 </ul>
-</details>
+</details> -->
 
 <a id="tools"></a>
 <h2>
@@ -136,7 +136,7 @@ mobile/    web/    backend/
     <source media="(prefers-color-scheme: light)" srcset="assets/monogram-light.svg">
     <img width="32" src="assets/monogram.svg" alt="AK">
   </picture><br>
-  <b>Alexandria, Egypt</b><br>
+  <b>Amr Kamaleldin</b><br>
   Open to software engineering internships and junior roles.<br>
   <sub>REMOTE &nbsp; / &nbsp; ON SITE IN ALEXANDRIA</sub><br><br>
   <a href="https://amrk.pages.dev/"><b>amrk.pages.dev ↗</b></a>
