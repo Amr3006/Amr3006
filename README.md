@@ -16,11 +16,13 @@
 </p>
 
 ```text
-       |\
-      /| \      amr@alexandria:~$ whoami
-     /_|__\     Amr Kamaleldin
-   \_______/    Software engineer
- ~~~  ~~~  ~~~  
+    | | | |
+  +---------+
+--|         |--  amr@alexandria:~$ whoami
+--|   A K   |--  Amr Kamaleldin
+--|         |--  Software engineer
+  +---------+
+    | | | |
 
 amr@alexandria:~$ cat about.txt
 > I build mobile apps and web platforms.
@@ -54,22 +56,16 @@ mobile/    web/    backend/
 
 <p><a href="https://github.com/Amr3006/Voyage/blob/main/docs/portfolio/Case_Study.md">Read the case study ↗</a></p>
 
-<table border="0" style="border: none;">
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Amr3006/mindscrap"><img width="100%" src="assets/mindscrap-hero.jpg" alt="Mindscrap on iPhone in light and dark modes"></a>
-<h3><a href="https://github.com/Amr3006/mindscrap">Mindscrap ↗</a></h3>
-<p>Save links, notes, code, images and PDFs from your browser or the iOS share sheet. Gemini summarizes each item in your language and files it by topic.</p>
-<code>React</code> <code>TypeScript</code> <code>Gemini</code>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Amr3006/Mal_App"><img width="100%" src="assets/mal-hero.png" alt="MyAnimeList Companion showing anime rankings and a series detail screen"></a>
-<h3><a href="https://github.com/Amr3006/Mal_App">MAL Lite ↗</a></h3>
-<p>Browse seasonal anime, keep a watchlist and post a reaction linked to the show. I built the API client, app state and community feed.</p>
-<code>Flutter</code> <code>Cubit</code> <code>Dio</code>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Amr3006/mindscrap"><img width="49%" src="assets/mindscrap-hero.jpg" alt="Mindscrap on iPhone in light and dark modes"></a>
+  <a href="https://github.com/Amr3006/Mal_App"><img width="49%" src="assets/mal-hero.png" alt="MyAnimeList Companion showing anime rankings and a series detail screen"></a>
+</p>
+
+<p><a href="https://github.com/Amr3006/mindscrap"><b>Mindscrap ↗</b></a> · <code>React</code> <code>TypeScript</code> <code>Gemini</code><br>
+Save links, notes, code, images and PDFs from your browser or the iOS share sheet. Gemini summarizes each item in your language and files it by topic.</p>
+
+<p><a href="https://github.com/Amr3006/Mal_App"><b>MAL Lite ↗</b></a> · <code>Flutter</code> <code>Cubit</code> <code>Dio</code><br>
+Browse seasonal anime, keep a watchlist and post a reaction linked to the show. I built the API client, app state and community feed.</p>
 
 <!-- <details>
 <summary><b>How Mindscrap makes a PDF searchable</b></summary>
@@ -102,8 +98,25 @@ mobile/    web/    backend/
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/toolkit-light.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.webp">
-  <img src="assets/toolkit-dark.webp" width="80%" alt="Explore selected work — Mobile (Flutter, Dart, Swift), Web (React, TypeScript, Next.js) and Backend (C#, .NET, SQL Server)">
+  <img src="assets/toolkit-dark.webp" width="80%" alt="Explore selected work — Mobile, Web and Backend">
 </picture></a>
+<br>
+<!-- Each technology is an independent PNG. Edit the URL and alt text together. -->
+<!-- Mobile -->
+<img width="5%" src="https://img.icons8.com/color/96/flutter.png" alt="Flutter" title="Flutter">
+<img width="5%" src="https://img.icons8.com/color/96/dart.png" alt="Dart" title="Dart">
+<img width="5%" src="https://img.icons8.com/color/96/swift.png" alt="Swift" title="Swift">
+<img src="assets/gap.png" width="10%" alt="">
+<!-- Web -->
+<img width="5%" src="https://img.icons8.com/color/96/react-native.png" alt="React" title="React">
+<img width="5%" src="https://img.icons8.com/color/96/typescript.png" alt="TypeScript" title="TypeScript">
+<img width="5%" src="https://img.icons8.com/color/96/nextjs.png" alt="Next.js" title="Next.js">
+<img src="assets/gap.png" width="10%" alt="">
+<!-- Backend -->
+<img width="5%" src="https://img.icons8.com/color/96/c-sharp-logo.png" alt="C#" title="C#">
+<img width="5%" src="https://img.icons8.com/color/96/net-framework.png" alt=".NET" title=".NET">
+<img width="5%" src="https://img.icons8.com/color/96/microsoft-sql-server.png" alt="SQL Server" title="SQL Server">
+<br><sub><a href="https://icons8.com/">Icons by Icons8</a></sub>
 </p>
 
 <a id="lab"></a>
