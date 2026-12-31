@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="423" viewBox="0 0 280 141">
+<title>MAL Lite — Flutter · Cubit · Dio</title>
+<style>
+text{font:15px Arial,sans-serif;fill:#253b3b}
+.name{font:bold 20px Arial,sans-serif;fill:#175f59}
+.stack{font:bold 12px monospace;fill:#934d30}
+@media(prefers-color-scheme:dark){text{fill:#d3dfdf}.name{fill:#89d1c5}.stack{fill:#f4b79a}}
+</style>
+<text x="3" y="23" class="name">MAL Lite ↗</text>
+<text x="3" y="46" class="stack">Flutter · Cubit · Dio</text>
+<text x="3" y="72">Browse seasonal anime, keep</text>
+<text x="3" y="92">a watchlist and share reactions.</text>
+<text x="3" y="112">I built the API client, app state</text>
+<text x="3" y="132">and community feed.</text>
+</svg>
